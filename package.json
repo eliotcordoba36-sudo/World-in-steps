@@ -1,0 +1,16 @@
+{
+  "name": "world-in-steps",
+  "version": "1.0.0",
+  "private": true,
+  "description": "World in Steps - juego de plataformas 2D",
+  "scripts": {
+    "build": "echo 'World in Steps ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
